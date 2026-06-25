@@ -1,0 +1,49 @@
+body{
+background-image: url(6d71ca79cbefc13cf12298c8bca3859c.png);
+background-size: cover;
+background-color: #a33362;
+margin-left: 750px;
+margin-top: 300px;
+
+}
+.arroz{
+width: 400px;
+height: 300px;
+border-radius:50px ;
+background-color: rgb(179, 113, 153);
+align-items: center;
+justify-content: center;
+}
+
+button{
+border-radius: 50px;
+background-color: rgb(175, 89, 136);
+border: 10px solid rgb(175, 89, 136);
+margin-top: 130px;
+margin-left: 140px;
+}
+
+select{
+border-radius: 30px;
+background-color: #E994B7;
+padding: 10px;
+
+
+
+}
+
+input[type="number"]{
+    background-color: #E994B7;
+    color:rgb(196, 43, 43);
+    border-radius:20px;
+    padding: 10px;
+   
+
+}
+h2{
+color: azure;
+margin-top: 80px;
+margin-bottom: 30px;
+margin-left: 50px;
+
+}
