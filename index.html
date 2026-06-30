@@ -1,27 +1,43 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>💲Conversor de Moeda💲</title>
+    <title>Telefone</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
 </head>
 <body>
-    <div id="geral">
-        <div class="arroz">
-  <h2>💵Conversor de Moeda</h2>
-  <select id="txtopcao">
-    <option value="1">1- Real para Dólar</option>
-    <option value="2">2- Real para Euro</option>
-      </select>
-    <input type="number" placeholder="Digite o valor que deseja converter" id="txtvalor" inputmode="decimal">
-    <button onclick="converter()">Converter</button>
-    <div id="resultado"></div>
+  
+       
+        <div class="telefone">
+            <h2>Telefones</h2>
+        
+           <select id="opcao">
+            <option value="">Selecione</option>
+             <option value="1">Polícia Militar</option>
+             <option value="2">Bombeiros</option>
+             <option value="3">SAMU</option>
+             <option value="4">Defesa Civil</option>
+             <option value="5">Polícia Civil</option>
+             <option value="6">Delegacia do Turismo</option>
+             <option value="7">Disque Denúncia</option>
+             <option value="8">Central de Atendimento à Mulher</option>
+             <option value="9"> Direitos Humanos</option>
+             <option value="10"> Procon</option>
+             <option value="11">HemoRio</option>
+             <option value="12">Detran</option>
+             <option value="13">Disque Ambiente</option>
+            
+           </select>
 
 
-    </div>
-</div>
-    
+           <button onclick="geral()">Verificar número</button>
+           
+           <h2 id="resultado"></h2>
+        </div>
+         <script src="script.js"></script>
+
+  
+   
 </body>
 </html>
